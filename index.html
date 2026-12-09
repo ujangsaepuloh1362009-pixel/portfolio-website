@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <meta name="description" content="Portfolio pribadi Ujang Saepuloh, pelajar yang sedang mempelajari web development, HTML, CSS, JavaScript, PHP, dan MySQL.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>MyPortfolio</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <img src="profil.jpeg" alt="Foto profil" class="profil-img">
+                <p class="greeting">Halo, saya</p>
+                <h1>Ujang Saepuloh</h1>
+                <h2>Web Developer Pemula</h2>
+                <p class="description">
+                    Saya adalah pelajar SMK jurusan RPL yang sedang mengembangkan kemampuan di bidang web development dan teknologi.</p>
+                <a href="#projects" class="hero-button">Lihat Project Saya</a>
+                <button onclick="ubahTema()">Ganti Tema</button>
+            </div>
+        </section>
+        <section class="about" id="about">
+            <h2>About Me</h2>
+            <p>
+                Saya adalah seorang pelajar yang tertarik dengan dunia
+                programming dan web development. Saat ini saya sedang
+                mempelajari HTML, CSS, JavaScript, PHP, dan MySQL.
+            </p>
+        </section>
+        <section class="skills" id="skills">
+            <h2>My Skills</h2>
+            <div class="skill-list">
+                <div>HTML</div>
+                <div>CSS</div>
+                <div>JavaScript</div>
+                <div>PHP</div>
+                <div>MySQL</div>
+            </div>
+        </section>
+        <section class="projects" id="projects">
+            <h2>My Projects</h2>
+            <div class="project-list">
+            <div class="project-card">
+                <h3>Website Inventaris</h3>
+                <p> Aplikasi CRUD untuk menambah, melihat, mengubah, dan menghapus data inventaris barang menggunakan PHP dan MySQL.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        Website pribadi untuk menampilkan profil dan kemampuan coding.
+                    </p>
+                </div>
+                <div class="project-card">
+                    <h3>Project Berikutnya</h3>
+                    <p>
+                        Akan diisi dengan proyek yang akan saya buat selanjutnya.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="contact" id="contact">
+            <h2>Contact Me</h2>
+            <p>
+                Tertarik bekerja sama atau berdiskusi? Silakan hubungi saya.
+            </p>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=usaepuloh538@gmail.com" target="_blank"> Hubungi Saya</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="tahun"></span> MyPortfolio. All Rights Reserved.</p>
+    </footer>
+    <button id="backToTop" onclick="kembaliKeAtas()">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>
