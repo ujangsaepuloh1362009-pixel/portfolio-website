@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
     <meta name="description" content="Portfolio pribadi Ujang Saepuloh, pelajar yang sedang mempelajari web development, HTML, CSS, JavaScript, PHP, dan MySQL.">
+    
+    <!-- SOCIAL MEDIA PREVIEW -->
+    <meta property="og:title" content="Portfolio Ujang Saepuloh">
+    <meta property="og:description" content="Portfolio pribadi pelajar SMK yang sedang belajar web development.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ujangsaepuloh1362009-pixel.github.io/portfolio-website/">
+    <meta name="theme-color" content="#111827">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -32,6 +40,7 @@
                 <button onclick="ubahTema()">Ganti Tema</button>
             </div>
         </section>
+
         <section class="about" id="about">
             <h2>About Me</h2>
             <p>
@@ -40,6 +49,7 @@
                 mempelajari HTML, CSS, JavaScript, PHP, dan MySQL.
             </p>
         </section>
+
         <section class="skills" id="skills">
             <h2>My Skills</h2>
             <div class="skill-list">
@@ -50,26 +60,32 @@
                 <div>MySQL</div>
             </div>
         </section>
+
         <section class="projects" id="projects">
             <h2>My Projects</h2>
+            <p class="projects-description">Berikut beberapa project yang saya buat selama belajar web development.</p>
             <div class="project-list">
             <div class="project-card">
                 <h3>Website Inventaris</h3>
                 <p> Aplikasi CRUD untuk menambah, melihat, mengubah, dan menghapus data inventaris barang menggunakan PHP dan MySQL.</p>
+                <p class="project-tech">HTML • CSS • PHP • MySQL</p>
+                <p class="project-completed">Selesai</p>
                 </div>
+
                 <div class="project-card">
                     <h3>Personal Portfolio</h3>
-                    <p>
-                        Website pribadi untuk menampilkan profil dan kemampuan coding.
-                    </p>
+                    <p>Website pribadi untuk menampilkan profil dan kemampuan coding.</p>
+                    <p class="project-tech">HTML • CSS • JavaScript</p>
+                    <p class="project-completed">Selesai</p>
                 </div>
+
                 <div class="project-card">
                     <h3>Project Berikutnya</h3>
-                    <p>
-                        Akan diisi dengan proyek yang akan saya buat selanjutnya.
-                    </p>
+                    <p>Project baru sedang dipersiapkan untuk menambah pengalaman web development.</p>
+                    <p class="project-status">Dalam Pengembangan</p>
                 </div>
             </div>
+
         </section>
         <section class="contact" id="contact">
             <h2>Contact Me</h2>

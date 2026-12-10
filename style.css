@@ -346,6 +346,26 @@ footer {
         bottom: 15px;
         font-size: 18px;
     }
+
+    .project-card h3 {
+        font-size: 18px;
+    }
+
+    .project-card p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .project-tech,
+    .project-status {
+        font-size: 12px;
+    }
+
+    .projects-description {
+        font-size: 14px;
+        margin-bottom: 25px;
+        padding: 0 10px;
+    }
 }
 /* DARK MODE */
 .dark-mode {
@@ -485,4 +505,108 @@ nav ul li a.active {
         opacity: 1;
         transform: scale(1);
     }
+}
+
+.project-tech {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 12px;
+    background-color: #eff6ff;
+    color: #2563eb;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.project-status {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 12px;
+    background-color: #fef3c7;
+    color: #92400e;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.project-card h3 {
+    font-size: 20px;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    line-height: 1.7;
+}
+
+.project-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: #38bdf8;
+}
+
+.project-completed {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 12px;
+    background-color: #dcfce7;
+    color: #166534;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* LABEL PROJECT SAAT DARK NODE */
+.dark-mode .project-tech {
+    background-color: #1e3a5f;
+    color: #bfdbfe;
+}
+
+.dark-mode .project-completed {
+    background-color: #14532d;
+    color: #bbf7d0;
+}
+
+.dark-mode .project-status {
+    background-color: #78350f;
+    color: #fde68a;
+}
+
+.projects-description {
+    max-width: 600px;
+    margin: 0 auto 35px;
+    text-align: center;
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* DESKRIPSI PROJECT SAAT DARK MODE */
+.dark-mode .projects-description {
+    color: #cbd5e1;
+}
+
+
+/* JUDUL PROJECT SAAT DARK MODE */
+.dark-mode .project-card h3 {
+    color: #f8fafc;
+}
+
+
+/* FOCUS UNTUK LINK DAN TOMBOL */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #38bdf8;
+    outline-offset: 4px;
+    border-radius: 6px;
 }
